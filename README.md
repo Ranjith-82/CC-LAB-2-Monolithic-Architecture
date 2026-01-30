@@ -2,8 +2,8 @@
 
 ## Student Details
 - Name: Ranjith Kumar V
-- SRN: PES1UG2XCSXXX
-- Course: Cloud Computing Lab
+- SRN: PES2UG23AM082
+- Course: Cloud Computing Lab-02
 
 ## Description
 This project demonstrates a Monolithic Architecture using a FastAPI-based fest management application.
